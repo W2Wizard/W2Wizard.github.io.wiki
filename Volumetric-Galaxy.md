@@ -16,7 +16,7 @@ This was the formula I needed inorder to start the idea. I made up a game with i
 
 # Continuation: Project Urilicon
 
-The previous iteratios were all just prototypes for the eventual actual project, [Urilicon](https://streamable.com/lqol1g).
+The previous iterations were all just prototypes for the eventual actual project, [Urilicon](https://streamable.com/lqol1g).
 
 This time it features a new functional chunking system developed by me (W2Wizard) & Mavmat.
 
